@@ -1,0 +1,23 @@
+{
+  "n_images": 8091,
+  "n_captions": 40455,
+  "vocab_size": 2652,
+  "split_images": {
+    "train": 6473,
+    "val": 809,
+    "test": 809
+  },
+  "checks": {
+    "has_usable_images": true,
+    "no_split_overlap": true,
+    "split_covers_all_images": true,
+    "vocab_save_load_roundtrip": true,
+    "special_token_ids": true,
+    "encode_starts_ends": true,
+    "embedding_shape_matches_vocab": true,
+    "pad_row_is_zero": true,
+    "image_shape": true,
+    "caption_batch_is_2d": true,
+    "padding_correct": true
+  }
+}

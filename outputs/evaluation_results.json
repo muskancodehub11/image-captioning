@@ -1,0 +1,10 @@
+{
+    "test_images": 809,
+    "checkpoint_epoch": 20,
+    "BLEU-1": 0.566,
+    "BLEU-2": 0.3888,
+    "BLEU-3": 0.2607,
+    "BLEU-4": 0.1739,
+    "METEOR": 0.3863,
+    "ROUGE-L": 0.4365
+}

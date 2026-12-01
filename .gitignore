@@ -1,0 +1,27 @@
+cat > .gitignore <<'EOF'
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+venv/
+.venv/
+.DS_Store
+.ipynb_checkpoints/
+
+# Dataset
+data/images/
+data/glove/
+data/captions.txt
+
+# Generated large files
+data/processed/inception_features.pt
+data/processed/glove_embedding_matrix.npy
+inception_features.pt
+glove_embedding_matrix.npy
+
+# Model checkpoints
+saved_models/*.pth
+
+# Temporary files
+*.log
+EOF

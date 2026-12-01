@@ -1,0 +1,77 @@
+======================================================================
+PHASE 1 - DATASET PREPARATION AND PREPROCESSING
+======================================================================
+
+[1] Captions read from: /content/Image-Captioning-CNN-LSTM/data/captions.txt
+    Caption rows (after removing empty ones): 40455
+
+    Example cleaning (original -> cleaned):
+      'A large wild cat is pursuing a horse across a meadow .'
+        -> 'a large wild cat is pursuing a horse across a meadow'
+      'Two brown dogs fight on the leafy ground .'
+        -> 'two brown dogs fight on the leafy ground'
+      'A man in shorts is standing on a rock looking out at the view from the hilltop .'
+        -> 'a man in shorts is standing on a rock looking out at the view from the hilltop'
+
+[2] Checking that every image exists and can be decoded (may take ~1 minute)...
+    Missing images   : 0  []
+    Corrupted images : 0  []
+    Total usable images   : 8091
+    Total usable captions : 40455
+    Captions per image    : 5.00 (Flickr8k should be 5)
+
+[3] Split by unique image name (80/10/10):
+    train:  6473 images,  32365 captions
+    val  :   809 images,   4045 captions
+    test :   809 images,   4045 captions
+    Any image shared between splits? NO (good)
+
+[4] Vocabulary (built from TRAIN captions only, min_freq=5):
+    Distinct words in train captions : 7652
+    Vocabulary size (with 4 specials): 2652
+    Saved to: /content/Image-Captioning-CNN-LSTM/saved_models/vocab.json
+    Most common words: [('a', 50712), ('in', 15151), ('the', 14658), ('on', 8701), ('is', 7476), ('and', 7073), ('dog', 6425), ('with', 6203)]
+
+    Example tokenisation:
+      cleaned : 'a child in a pink dress is climbing up a set of stairs in an entry way'
+      tokens  : ['<start>', 'a', 'child', 'in', 'a', 'pink', 'dress', 'is', 'climbing', 'up', 'a', 'set', 'of', 'stairs', 'in', 'an', '<unk>', 'way', '<end>']
+      ids     : [1, 4, 42, 5, 4, 85, 172, 8, 123, 52, 4, 394, 13, 421, 5, 29, 3, 655, 2]
+      decoded : 'a child in a pink dress is climbing up a set of stairs in an way'
+
+[5] GloVe embedding matrix:
+    Matrix shape        : (2652, 300)  (vocab_size x 300)
+    Found in GloVe      : 2638 / 2648  (99.62%)
+    Missing from GloVe  : 10  e.g. ['rollerblader', 'floaties', 'wakeboarder', 'waterskier', 'bicycler', 'dalmation', 'outstreached', 'parasails', 'somthing', 'wakeboards']
+    Saved to: /content/Image-Captioning-CNN-LSTM/data/processed/glove_embedding_matrix.npy
+
+[6] DataLoaders:
+    train:  32365 (image, caption) pairs, 1012 batches
+    val  :   4045 (image, caption) pairs, 127 batches
+    test :   4045 (image, caption) pairs, 127 batches
+
+    One training batch:
+      images   : (32, 3, 299, 299)   dtype=torch.float32
+      captions : (32, 24)   dtype=torch.int64  (batch, longest caption)
+      lengths  : (32,)   values=[12, 24, 20, 10, 20, 14, 10, 12]...
+      image value range: -2.12 to 2.64  (normalised)
+
+    One test (evaluation) batch:
+      images: (32, 3, 299, 299), first file: 1007129816_e794419615.jpg, references per image: 5
+
+[7] Sample batch picture saved to: /content/Image-Captioning-CNN-LSTM/outputs/phase1_sample_batch.png
+
+======================================================================
+CHECKS
+  [PASS] has_usable_images
+  [PASS] no_split_overlap
+  [PASS] split_covers_all_images
+  [PASS] vocab_save_load_roundtrip
+  [PASS] special_token_ids
+  [PASS] encode_starts_ends
+  [PASS] embedding_shape_matches_vocab
+  [PASS] pad_row_is_zero
+  [PASS] image_shape
+  [PASS] caption_batch_is_2d
+  [PASS] padding_correct
+======================================================================
+PHASE 1 VERIFIED - you can move to Phase 2.
