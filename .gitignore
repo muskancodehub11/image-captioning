@@ -1,4 +1,3 @@
-cat > .gitignore <<'EOF'
 # Python
 __pycache__/
 *.py[cod]
@@ -19,9 +18,12 @@ data/processed/glove_embedding_matrix.npy
 inception_features.pt
 glove_embedding_matrix.npy
 
-# Model checkpoints
+# Model checkpoints (Part 1 and Part 2)
 saved_models/*.pth
+saved_models_vit/*.pth
+saved_models_vit/*.pt
+vit_features_cache/
 
-# Temporary files
+# Backups and temporary files
+*.bak*
 *.log
-EOF

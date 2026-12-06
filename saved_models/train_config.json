@@ -1,0 +1,24 @@
+{
+  "epochs": 20,
+  "batch_size": 64,
+  "lr": 0.0005,
+  "hidden_dim": 512,
+  "dropout": 0.5,
+  "patience": 4,
+  "finetune_embeddings": false,
+  "num_samples": 8,
+  "seed": 42,
+  "vocab_size": 2652,
+  "device": "cuda",
+  "train_pairs": 32365,
+  "val_pairs": 4045,
+  "decoder_hparams": {
+    "vocab_size": 2652,
+    "embed_dim": 300,
+    "hidden_dim": 512,
+    "feature_dim": 2048,
+    "dropout": 0.5,
+    "pad_idx": 0,
+    "freeze_embeddings": true
+  }
+}
