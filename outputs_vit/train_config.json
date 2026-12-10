@@ -1,0 +1,31 @@
+{
+  "epochs": 20,
+  "batch_size": 32,
+  "lr": 0.0001,
+  "weight_decay": 0.01,
+  "warmup_steps": 500,
+  "grad_clip": 1.0,
+  "patience": 5,
+  "num_workers": 4,
+  "save_dir": "/kaggle/working/saved_models_vit",
+  "out_dir": "/kaggle/working/outputs_vit",
+  "resume": false,
+  "max_steps": 0,
+  "vocab_size": 2652,
+  "device": "cuda",
+  "train_pairs": 32365,
+  "val_pairs": 4045,
+  "trainable_params": 15747676,
+  "frozen_params": 85798656,
+  "decoder_hparams": {
+    "vocab_size": 2652,
+    "d_model": 512,
+    "nhead": 8,
+    "num_layers": 3,
+    "dim_feedforward": 2048,
+    "dropout": 0.1,
+    "vit_dim": 768,
+    "max_seq_len": 42,
+    "pad_idx": 0
+  }
+}

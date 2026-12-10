@@ -1,0 +1,31 @@
+
+!python -m vit_transformer.train --epochs 20 --batch_size 32 --num_workers 4 \
+  --save_dir /kaggle/working/saved_models_vit --out_dir /kaggle/working/outputs_vit
+device: cuda | Tesla T4
+Loading weights: 100%|██████████████████████| 198/198 [00:00<00:00, 2781.25it/s]
+[transformers] ViTModel LOAD REPORT from: google/vit-base-patch16-224
+Key                 | Status     | 
+--------------------+------------+-
+classifier.weight   | UNEXPECTED | 
+classifier.bias     | UNEXPECTED | 
+pooler.dense.bias   | MISSING    | 
+pooler.dense.weight | MISSING    | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+- MISSING:	those params were newly initialized because missing from the checkpoint. Consider training on your downstream task.
+trainable: 15,747,676 | frozen (ViT): 85,798,656
+Epoch 01/20 | train 4.8092 | val 3.5524 | ppl 34.9 | lr 9.98e-05 | 247s  <- best, saved
+Epoch 02/20 | train 3.3738 | val 3.1643 | ppl 23.7 | lr 9.85e-05 | 129s  <- best, saved
+Epoch 03/20 | train 3.0638 | val 2.9901 | ppl 19.9 | lr 9.60e-05 | 130s  <- best, saved
+Epoch 04/20 | train 2.8776 | val 2.8959 | ppl 18.1 | lr 9.22e-05 | 130s  <- best, saved
+Epoch 05/20 | train 2.7431 | val 2.8288 | ppl 16.9 | lr 8.74e-05 | 130s  <- best, saved
+Epoch 06/20 | train 2.6375 | val 2.7865 | ppl 16.2 | lr 8.16e-05 | 130s  <- best, saved
+Epoch 07/20 | train 2.5491 | val 2.7584 | ppl 15.8 | lr 7.50e-05 | 130s  <- best, saved
+Epoch 08/20 | train 2.4750 | val 2.7380 | ppl 15.5 | lr 6.77e-05 | 130s  <- best, saved
+Epoch 09/20 | train 2.4105 | val 2.7270 | ppl 15.3 | lr 6.00e-05 | 131s  <- best, saved
+Epoch 10/20 | train 2.3541 | val 2.7206 | ppl 15.2 | lr 5.20e-05 | 131s  <- best, saved
+Epoch 11/20 | train 2.3059 | val 2.7110 | ppl 15.0 | lr 4.40e-05 | 130s  <- best, saved
+Epoch 12/20 | train 2.2645 | val 2.7118 | ppl 15.1 | lr 3.61e-05 | 130s         
+Epoch 13/20 | train 2.2288 | val 2.7090 | ppl 15.0 | lr 2.85e-05 | 130s  <- best, saved
+epoch 14 train:  29%|███▍        | 292/1012 [00:34<01:22,  8.72it/s, loss=2.390]

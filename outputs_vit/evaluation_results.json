@@ -1,0 +1,11 @@
+{
+  "split": "test",
+  "images": 809,
+  "checkpoint_epoch": 13,
+  "BLEU-1": 0.6016,
+  "BLEU-2": 0.4319,
+  "BLEU-3": 0.2976,
+  "BLEU-4": 0.1996,
+  "METEOR": 0.4198,
+  "ROUGE-L": 0.4669
+}

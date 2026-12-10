@@ -1,0 +1,50 @@
+[
+  {
+    "image": "378453580_21d688748e.jpg",
+    "cnn_lstm": "a dog jumps over a hurdle",
+    "vit_transformer": "a dog is running through a tree",
+    "reference": "a dog is jumping over a log in a wooded area while carrying another log"
+  },
+  {
+    "image": "2848571082_26454cb981.jpg",
+    "cnn_lstm": "a black and brown dog is jumping over a red and white pole",
+    "vit_transformer": "a black dog jumps to catch a ball",
+    "reference": "a black and brown dog jumps in the air to catch a soccer ball"
+  },
+  {
+    "image": "264928854_d9e61f3a8e.jpg",
+    "cnn_lstm": "a woman in a white shirt and a black cap is standing next to a man in a white shirt",
+    "vit_transformer": "a man with a red shirt is standing next to a store",
+    "reference": "a man is talking on a cellphone outside of a bar"
+  },
+  {
+    "image": "2923475135_a6b6e13d26.jpg",
+    "cnn_lstm": "a horse rider is jumping over a hurdle",
+    "vit_transformer": "a horse rider jumps over a horse",
+    "reference": "a brown horse with a rider sitting on him is jumping over a blue barrier"
+  },
+  {
+    "image": "3411393875_a9ff73c67a.jpg",
+    "cnn_lstm": "a woman and a woman are posing for a picture",
+    "vit_transformer": "two men are standing in front of a man in a white shirt",
+    "reference": "a man in a red shirt standing next to a woman in a black shirt with a car in the background"
+  },
+  {
+    "image": "86542183_5e312ae4d4.jpg",
+    "cnn_lstm": "a child in a red jacket and blue jeans is skiing down a snowy hill",
+    "vit_transformer": "a man in a black coat is snowboarding down a snow covered hill",
+    "reference": "two boys play hockey on a frozen pond"
+  },
+  {
+    "image": "2524084967_a5e011b73d.jpg",
+    "cnn_lstm": "a man is doing a trick on a bicycle",
+    "vit_transformer": "a man on a bike is jumping in the air",
+    "reference": "a cyclist is performing a jump next to a black advertising banner"
+  },
+  {
+    "image": "2710563762_06d48329d7.jpg",
+    "cnn_lstm": "a group of men are playing basketball",
+    "vit_transformer": "a group of people are playing basketball",
+    "reference": "a girl basketball player wearing blue is blocking another girl player wearing yellow"
+  }
+]
