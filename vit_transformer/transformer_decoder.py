@@ -23,7 +23,7 @@ class TransformerCaptionDecoder(nn.Module):
                  max_seq_len: int = config.MAX_SEQ_LEN,
                  pad_idx: int = config.PAD_IDX):
         super().__init__()
-        # saved inside checkpoints so the same architecture can be rebuilt later
+        
         self.hparams = dict(vocab_size=vocab_size, d_model=d_model, nhead=nhead,
                             num_layers=num_layers, dim_feedforward=dim_feedforward,
                             dropout=dropout, vit_dim=vit_dim, max_seq_len=max_seq_len,
